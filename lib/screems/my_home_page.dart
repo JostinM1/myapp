@@ -96,7 +96,57 @@ class _MyHomePageState extends State<MyHomePage> {
             // un botón con estilo, bordes redondeados
             // Un botón que sea un ícono
             // Un botón Icono con texto
-            ElevatedButton(onPressed: () => {}, child: Text('Botón 1'))
+
+
+/*
+TAREA DE BOTONES
+
+            SizedBox(height: 20),
+
+            // Botón normal
+            ElevatedButton(onPressed: () => {}, child: Text('Botón 1')),
+            
+            SizedBox(height: 20),
+
+            //Botón con estilo
+            ElevatedButton(
+              onPressed: () => {},
+              child: Text('Botón con Estilo'),
+              style: ElevatedButton.styleFrom(
+                backgroundColor: Colors.blue,
+                foregroundColor: Colors.white,
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(20),
+                ),
+              ),
+            ),
+
+            SizedBox(height: 20),
+
+            //Botón que sea un icono
+            IconButton(
+              onPressed: () => {},
+              icon: Icon(Icons.favorite),
+              color: Colors.red,
+              style: IconButton.styleFrom(iconSize: 50,
+                                          side: BorderSide(width: 2),
+                                          backgroundColor: Colors.blue,
+                                          ),
+              
+            ),
+
+            SizedBox(height: 20),
+
+            //Botón con icono y estilo
+            ElevatedButton.icon(
+              onPressed: () => {},
+              icon: Icon(Icons.add_shopping_cart),
+              label: Text("Añade al carrito"),
+            )
+
+//--------------------------------------------------------------
+*/         
+
           ],
         ),
       ),
